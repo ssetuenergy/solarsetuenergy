@@ -1,1 +1,8 @@
-{}
+{
+  "/api/check-mobile-exist/route": "app/api/check-mobile-exist/route.js",
+  "/api/login/route": "app/api/login/route.js",
+  "/api/query/route": "app/api/query/route.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js",
+  "/welcome/page": "app/welcome/page.js"
+}

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 64, "column": 0}, "map": {"version":3,"sources":["file:///Users/virenderjangra/Documents/Code%20Related%20Data/Solar%20Setu%20Energy/solarsetuenergy/src/app/api/logout/route.js"],"sourcesContent":["import { NextResponse } from \"next/server\";\n\nexport async function POST() {\n  const response = NextResponse.json({ success: true });\n  response.cookies.set(\"token\", \"\", {\n    httpOnly: true,\n    sameSite: \"lax\",\n    path: \"/\",\n    maxAge: 0,\n  });\n  return response;\n}\n"],"names":["POST","response","json","success","cookies","set","httpOnly","sameSite","path","maxAge"],"mappings":";;;;AAAA;;AAEO,eAAeA;IACpB,MAAMC,WAAW,gJAAY,CAACC,IAAI,CAAC;QAAEC,SAAS;IAAK;IACnDF,SAASG,OAAO,CAACC,GAAG,CAAC,SAAS,IAAI;QAChCC,UAAU;QACVC,UAAU;QACVC,MAAM;QACNC,QAAQ;IACV;IACA,OAAOR;AACT"}}]
+}

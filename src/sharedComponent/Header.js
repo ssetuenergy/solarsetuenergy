@@ -183,7 +183,7 @@ export default function Header() {
   return (
     <>
       <header className="fixed top-0 right-0 left-0 z-40 border-b border-slate-100 bg-white/95 shadow-sm backdrop-blur-sm">
-        <div className="mx-auto flex h-14 max-w-site items-center px-4 sm:h-16 sm:px-6 md:h-[72px] md:px-8">
+        <div className="mx-auto flex h-14 max-w-site items-center px-4 sm:h-16 sm:px-6 md:h-[80px] md:px-8">
           <a href="/" aria-label="solarsetuenergy home" className="shrink-0">
             <Image
               src={Logo}
